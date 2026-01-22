@@ -1,0 +1,525 @@
+Name,Area,Weaknesses,HP,Shields,EXP,JP,Leaf,Steal,Drop
+Shambling Weed,WoodlandsWishvale Trail,SpAxFnFiThDk,145,3,2,1,10,Olive of Life,Olive of Life x1 (3%)
+Scaled Viper,WoodlandsWishvale Trail,SwDgStTmWiDk,153,2,3,1,10,Inspiriting Plum,Inspiriting Plum x1 (7%)
+Marmot,WoodlandsWishvale Trail,SwSpDgStFiLt,142,2,2,1,10,Healing Grape,Healing Grape x1 (10%)
+Howler,WoodlandsCerulean Caverns,SwSpBwFnIcTh,146,2,3,1,19,Energizing Pomegranate,Energizing Pomegranate x1 (5%)
+White Bat,WoodlandsCerulean Caverns,AxBwStFnThDk,142,2,2,2,21,Energizing Pomegranate,Energizing Pomegranate x1 (5%)
+Wolf,WoodlandsCerulean Caverns,SwSpAxFnThDk,137,2,2,1,19,Healing Grape,Healing Grape x1 (10%)
+Scarlet Wing,WoodlandsWishvale,SwDgBwStLt,500,2,4,2,42,-,Healing Grape x1 (20%) Olive of Life x1 (5%)
+Majestic Marmot,WoodlandsValore Trail,SwDgAxStFiLt,187,2,2,1,42,Healing Grape,Healing Grape x1 (10%)
+Spud Bug,WoodlandsValore Trail,SwDgBwTmIcWi,205,2,3,1,40,Energizing Pomegranate,Energizing Pomegranate x1 (5%)
+Mossy Meep,WoodlandsValore Trail,SpDgBwStFiDk,194,2,3,2,40,Inspiriting Plum,Inspiriting Plum x1 (7%)
+Forest Ratkin I,WoodlandsValore Trail,SwDgAxFiThLt,182,2,2,2,42,Lumber,Lumber x1 (15%) Lumber x2 (10%) Lumber x3 (5%)
+Ice Lizardman I,FrostlandsEmberglow Wilds,SwAxStFiDk,208,2,3,1,41,Stone,Stone x1 (15%) Stone x2 (10%) Stone x3 (5%)
+Ash Raven,FrostlandsEmberglow Wilds,SpDgAxBwThLt,200,2,3,2,41,Energizing Pomegranate,Energizing Pomegranate x1 (5%)
+Snow Marmot,FrostlandsEmberglow Wilds,SwDgAxFiThWi,182,2,2,1,39,Healing Grape,Healing Grape x1 (10%)
+White Howler,FrostlandsEmberglow Wilds,SwDgBwFiThDk,190,2,2,2,41,Inspiriting Plum,Inspiriting Plum x1 (7%)
+Night Raven,FlatlandsTheatropolis Plains,SpAxBwIcThLt,184,2,2,1,40,Energizing Pomegranate,Energizing Pomegranate x1 (5%)
+Shaggy Meep,FlatlandsTheatropolis Plains,SwAxStFnFiDk,182,2,2,1,40,Inspiriting Plum,Inspiriting Plum x1 (7%)
+Wanderweed,FlatlandsTheatropolis Plains,SwDgAxFnFiTh,199,3,3,2,40,Olive of Life,Olive of Life x1 (3%)
+Flatlands Froggen I,FlatlandsTheatropolis Plains,DgBwTmIcDk,182,2,2,1,38,Cloth,Cloth x1 (15%) Cloth x2 (10%) Cloth x3 (5%)
+Flatlands Froggen II,FlatlandsTheatropolis Plains,AxBwStIcLt,208,2,3,1,40,Cloth,Cloth x1 (15%) Cloth x2 (10%) Cloth x3 (5%)
+Meep,FlatlandsTheatropolis Plains,SwDgAxStFiLt,186,2,2,1,41,Inspiriting Plum,Inspiriting Plum x1 (7%)
+Aggressive Ant,FlatlandsTheatropolis Plains,SwDgBwTmWiDk,198,2,3,1,38,Healing Grape,Healing Grape x1 (10%)
+Ice Lizardman II,FrostlandsSnowshard Grotto,SwDgStFiDk,218,2,4,2,51,Stone,Stone x1 (15%) Stone x2 (10%) Stone x3 (5%)
+Snow Lizard,FrostlandsSnowshard Grotto,BwTmFiDk,205,2,3,2,50,Herb of Vitality,Herb of Vitality x1 (8%)
+Majestic Snow Marmot,FrostlandsSnowshard Grotto,SwDgStFiThWi,209,2,4,2,48,Healing Grape,Healing Grape x1 (10%)
+Frostwing Serpent,FrostlandsSnowshard Grotto,DgStTmTh,198,2,2,2,49,Energizing Pomegranate,Energizing Pomegranate x1 (5%)
+Wind Wisp,FlatlandsSerpent's Burrow,AxTmFiThDk,220,2,4,3,62,Wind Soulstone,Wind Soulstone x1 (4%)
+Red Viper,FlatlandsSerpent's Burrow,SwDgAxBwIcTh,215,2,3,4,62,Herb of Healing,Herb of Healing x1 (8%)
+Ettin Serpent,FlatlandsSerpent's Burrow,SwDgAxFi,752,4,6,2,63,Herb of Healing,Herb of Healing x1 (8%)
+Venomous Viper,FlatlandsSerpent's Burrow,SwAxBwStFiDk,239,2,5,4,57,Herb of Vitality,Herb of Vitality x1 (8%)
+Flatlands Froggen III,FlatlandsSerpent's Burrow,AxBwStIc,252,2,5,3,62,Cloth,Cloth x1 (15%) Cloth x2 (10%) Cloth x3 (5%)
+Gabbrodillo,WoodlandsPath to Herminia's Manse,SwSpBwTmIcDk,233,2,3,2,58,Healing Grape,Healing Grape x1 (10%)
+Sentinel Mk.II,WoodlandsPath to Herminia's Manse,SwDgBwFiThDk,246,2,5,2,63,Inspiriting Plum,Inspiriting Plum x1 (7%)
+Rampant Weed,WoodlandsPath to Herminia's Manse,SpDgBwFiWiDk,230,3,4,2,60,Olive of Life,Olive of Life x1 (3%)
+Shadow Bat,WoodlandsPath to Herminia's Manse,SwDgAxIcWiLt,245,2,5,2,58,Energizing Pomegranate,Energizing Pomegranate x1 (5%)
+Manticore,WoodlandsPath to Herminia's Manse,SwStFnWi,752,4,6,2,63,Energizing Pomegranate,Energizing Pomegranate x1 (5%)
+Snow Fox,FrostlandsEmberglow Laboratory: Entrance,SwAxStTmFiTh,223,2,3,2,60,Healing Grape,Healing Grape x1 (10%)
+Snow Yak,FrostlandsEmberglow Laboratory: Entrance,SwSpStTh,752,4,6,2,63,Inspiriting Plum,Inspiriting Plum x1 (7%)
+Dark Sentinel,FrostlandsEmberglow Laboratory: Entrance Emberglow Laboratory,SwSpAxTmFiLt,228,2,5,2,58,Shadow Soulstone,Shadow Soulstone x1 (4%)
+Shadow Wisp,FrostlandsEmberglow Laboratory: Entrance Emberglow Laboratory,BwTmIcWiLt,239,2,5,1,62,Shadow Soulstone,Shadow Soulstone x1 (4%)
+Researcher I,FrostlandsEmberglow Laboratory,SpDgAxStIcWi,222,2,4,2,62,Inspiriting Plum,Inspiriting Plum x1 (7%)
+Senior Fellow,FrostlandsEmberglow Laboratory,AxTmIcLt,752,4,6,2,63,Herb of Vitality,Herb of Vitality x1 (8%)
+Thespian (Dancer),FlatlandsAmphitheatre: Rehearsal Room Amphitheatre: Dressing Room,DgBwStTmThWi,215,2,3,2,59,Healing Grape,Healing Grape x1 (10%)
+Thespian (Scholar),FlatlandsAmphitheatre: Rehearsal Room Amphitheatre: Dressing Room,SwAxBwStIcDk,232,2,5,2,63,Energizing Pomegranate,Energizing Pomegranate x1 (5%)
+Fire Sentinel,FlatlandsAmphitheatre: Rehearsal Room Amphitheatre: Dressing Room,SwDgAxIcWiLt,247,2,5,2,63,Fire Soulstone,Fire Soulstone x1 (4%)
+Thespian (Aristocrat),FlatlandsAmphitheatre: Rehearsal Room Amphitheatre: Dressing Room,SpDgTmFnFiWi,226,2,4,2,57,Inspiriting Plum,Inspiriting Plum x1 (7%)
+Thespian (Warrior),FlatlandsAmphitheatre: Dressing Room,SwAxIcLt,752,4,6,2,63,Healing Grape,Healing Grape x1 (10%)
+Dark Sentinel Mk.II,FrostlandsSnowbloom Ruins,SwSpDgAxFiLt,330,2,7,3,101,Shadow Soulstone,Shadow Soulstone x1 (4%)
+Dark Guardian,FrostlandsSnowbloom Ruins,SwAxStFiLt,351,2,7,3,102,Shadow Soulstone,Shadow Soulstone x1 (4%)
+High Wolf,FrostlandsSnowbloom Ruins Subterranean Snow Ruins,SwDgAxBwThDk,307,2,4,3,99,Healing Grape,Healing Grape x1 (10%)
+Albino Bat,FrostlandsSnowbloom Ruins Subterranean Snow Ruins,SwAxBwTmIcDk,346,2,5,4,104,Energizing Pomegranate,Energizing Pomegranate x1 (5%)
+Reptalios,FrostlandsSubterranean Snow Ruins,AxStFiDk,1075,4,9,4,105,Healing Grape,Healing Grape x1 (10%)
+Dire Night Raven,FlatlandsKnights Ardante Garrison,DgBwTmIcThLt,346,2,5,3,102,Energizing Pomegranate,Energizing Pomegranate x1 (5%)
+Antagonistic Ant,FlatlandsKnights Ardante Garrison,SwDgAxBwIcDk,307,2,4,3,102,Healing Grape,Healing Grape x1 (10%)
+Bloody Bull,FlatlandsKnights Ardante Garrison,SwStThLt,1075,4,9,4,105,Energizing Pomegranate,Energizing Pomegranate x1 (5%)
+Wind Sentinel,FlatlandsKnights Ardante Garrison,SwAxBwTmThDk,342,2,7,3,102,Wind Soulstone,Wind Soulstone x1 (4%)
+Wind Guardian,FlatlandsKnights Ardante Garrison,SwDgAxThDk,336,2,7,3,102,Wind Soulstone,Wind Soulstone x1 (4%)
+Avalanche Mushroom,FrostlandsEmberglow Slopes,SwDgAxTmFiLt,311,2,5,3,104,Olive of Life,Olive of Life x1 (3%)
+Ice Wisp,FrostlandsEmberglow Slopes,AxTmFiThDk,307,2,4,4,95,Ice Soulstone,Ice Soulstone x1 (4%)
+Ice Lizardking I,FrostlandsEmberglow Slopes,DgBwStFiDk,1075,4,9,4,105,Stone,Stone x1 (15%) Stone x2 (10%) Stone x3 (5%)
+Ice Lizardman III,FrostlandsEmberglow Slopes,DgBwTmFiWi,324,2,7,3,96,Stone,Stone x1 (15%) Stone x2 (10%) Stone x3 (5%)
+Frost Fox,FrostlandsEmberglow Slopes,SwAxBwStFiTh,352,2,7,3,105,Healing Grape,Healing Grape x1 (10%)
+Bodyguard I,WoodlandsAuguste's Villa: Entrance,SwDgBwStThDk,318,2,5,4,98,Inspiriting Plum,Inspiriting Plum x1 (7%)
+Guard Dog,WoodlandsAuguste's Villa: Entrance,SwDgBwStIcLt,307,2,4,4,103,Healing Grape,Healing Grape x1 (10%)
+Thunder Curator,WoodlandsAuguste's Villa: Entrance,SwDgBwTmIcWi,1075,4,9,4,105,Thunder Soulstone,Thunder Soulstone x1 (4%)
+Thunder Sentinel,WoodlandsAuguste's Villa: Entrance,SwSpAxTmIcWi,329,2,7,4,101,Thunder Soulstone,Thunder Soulstone x1 (4%)
+Thunder Guardian,WoodlandsAuguste's Villa: Entrance,SwAxTmIcWi,343,2,7,4,101,Thunder Soulstone,Thunder Soulstone x1 (4%)
+Herminia's Soldier I,WoodlandsHerminia's Manse Herminia's Manse: Cellars,DgAxBwStFiLt,473,2,11,6,159,Healing Grape,Healing Grape x1 (10%)
+Herminia's Soldier II,WoodlandsHerminia's Manse Herminia's Manse: Cellars,SpDgAxBwFiLt,492,3,13,6,153,Olive of Life,Olive of Life x1 (3%)
+Remnant,WoodlandsHerminia's Manse Herminia's Manse: Cellars,SwSpAxLtDk,1600,5,20,6,168,Olive of Life,Olive of Life x1 (3%)
+Ice Guardian,Woodlands FrostlandsHerminia's Manse Ceremonial Square Cathedral of Tytos,SwTmFnFiDk,534,2,16,6,166,Ice Soulstone,Ice Soulstone x1 (4%)
+Flame Guardian,Woodlands FlatlandsHerminia's Manse Amphitheatre: Backstage Amphitheatre: Underground,SwAxTmIcDk,518,2,15,5,157,Fire Soulstone,Fire Soulstone x1 (4%)
+Flame Remnant,WoodlandsHerminia's Manse: Cellars,SwDgAxIcWi,516,3,15,6,161,Fire Soulstone,Fire Soulstone x1 (4%)
+Ice Remnant,WoodlandsHerminia's Manse: Cellars,SwAxTmFiTh,533,3,16,5,152,Ice Soulstone,Ice Soulstone x1 (4%)
+Ice Sentinel,FrostlandsCeremonial Square Cathedral of Tytos,DgAxStFnFiDk,493,2,15,6,160,Ice Soulstone,Ice Soulstone x1 (4%)
+Research Fellow,FrostlandsCeremonial Square Cathedral of Tytos,DgAxBwFnIcLt,477,3,13,5,168,Inspiriting Plum,Inspiriting Plum x1 (7%)
+Scarlet Wing Believer,FrostlandsCeremonial Square Cathedral of Tytos,DgBwTmFnThLt,457,2,11,5,157,Healing Grape,Healing Grape x1 (10%)
+Ice Curator,FrostlandsCathedral of Tytos,SwDgBwTmFiWi,1600,5,20,6,168,Ice Soulstone,Ice Soulstone x1 (4%)
+Thespian (Lecturer),FlatlandsAmphitheatre: Backstage Amphitheatre: Underground,SwDgBwTmThWi,467,3,13,5,158,Inspiriting Plum,Inspiriting Plum x1 (7%)
+Thespian (Professor),FlatlandsAmphitheatre: Backstage Amphitheatre: Underground,SwDgStTmWiLt,457,3,11,5,158,Healing Grape,Healing Grape x1 (10%)
+Fire Elemental,FlatlandsAmphitheatre: Backstage Amphitheatre: Underground,AxTmIcDk,1600,5,20,6,168,Fire Soulstone,Fire Soulstone x1 (4%)
+Flame Curator,FlatlandsAmphitheatre: Backstage Amphitheatre: Underground,SwDgBwTmIcDk,532,2,16,5,168,Fire Soulstone,Fire Soulstone x1 (4%)
+Sea Birdian I,CoastlandsRippletide Coast,SwSpTmFiTh,1186,3,11,7,199,Metal,Metal x1 (15%) Metal x2 (10%) Metal x3 (5%)
+Scissor Crab,CoastlandsRippletide Coast,DgAxStWi,1279,3,14,7,205,Herb of Healing,Herb of Healing x1 (8%)
+Hermit Conch,CoastlandsRippletide Coast,SwAxStFiTh,1388,3,15,7,199,Healing Grape,Healing Grape x1 (10%)
+Sea Birdian II,CoastlandsRippletide Coast,SwSpTmFiTh,1229,3,12,7,206,Metal,Metal x1 (15%) Metal x2 (10%) Metal x3 (5%)
+Sea Birdian III,CoastlandsIsle of Orsa Isle of Orsa: Depths,SwSpTmIcWi,1240,3,14,7,218,Metal,Metal x1 (15%) Metal x2 (10%) Metal x3 (5%)
+Sea Birdian IV,CoastlandsIsle of Orsa Isle of Orsa: Depths,SwSpTmFiTh,1254,3,16,7,216,Metal,Metal x1 (15%) Metal x2 (10%) Metal x3 (5%)
+Brine Anemone,CoastlandsIsle of Orsa Isle of Orsa: Depths,DgAxBwFnWi,1369,4,20,7,204,Herb of Healing,Herb of Healing x1 (8%)
+Barnacle Crab,CoastlandsIsle of Orsa Isle of Orsa: Depths,DgAxStWi,1327,3,18,7,200,Herb of Healing,Herb of Healing x1 (8%)
+Winged Serpent,CoastlandsIsle of Orsa: Depths,DgStTmWi,2170,6,24,8,221,Energizing Pomegranate,Energizing Pomegranate x1 (5%)
+Pufferfish,CoastlandsMiddlesea,SpDgBwTh,1454,3,11,7,200,Energizing Pomegranate,Energizing Pomegranate x1 (5%)
+Blue Jellyfish,CoastlandsMiddlesea,SpDgFiLt,1569,3,14,7,203,Olive of Life,Olive of Life x1 (3%)
+Seahorse,CoastlandsMiddlesea,AxStFiDk,1477,3,12,7,205,Healing Grape,Healing Grape x1 (10%)
+Scythe Crab,CoastlandsMiddlesea,AxBwFiWi,1660,3,15,7,190,Herb of Healing,Herb of Healing x1 (8%)
+Forest Ratkin II,WoodlandsWest Valore Trail,DgAxThLt,1388,3,13,8,237,Lumber,Lumber x1 (15%) Lumber x2 (10%) Lumber x3 (5%)
+Vampire Bat,WoodlandsWest Valore Trail,SpBwStDk,1471,3,17,8,247,Herb of Awakening,Herb of Awakening x1 (8%)
+Forest Ratkin III,WoodlandsWest Valore Trail,SpAxFnFi,1412,3,15,8,242,Lumber,Lumber x1 (15%) Lumber x2 (10%) Lumber x3 (5%)
+Mortal Mushroom,WoodlandsWest Valore Trail,DgAxThLt,1533,3,19,8,244,Herb of Healing,Herb of Healing x1 (8%)
+Withered Wanderweed,CliftlandsCragspear Pass,SwAxFnFi,1456,4,15,8,243,Olive of Life,Olive of Life x1 (3%)
+Cliff Birdian I,CliftlandsCragspear Pass,SwSpAxLt,1388,3,13,8,246,Metal,Metal x1 (15%) Metal x2 (10%) Metal x3 (5%)
+Lloris,CliftlandsCragspear Pass,DgStTmFiWi,1535,3,19,8,229,Inspiriting Plum,Inspiriting Plum x1 (7%)
+Laughing Hyaena,CliftlandsCragspear Pass,AxBwFnFiDk,1481,3,17,8,237,Herb of Healing,Herb of Healing x1 (8%)
+Cliff Birdian II,CliftlandsGray Grotto Gray Grotto: Depths,SwSpAxLt,1454,3,14,8,242,Metal,Metal x1 (15%) Metal x2 (10%) Metal x3 (5%)
+Armor Eater,CliftlandsGray Grotto Gray Grotto: Depths,SwAxFnWi,1645,3,18,8,255,Healing Grape,Healing Grape x1 (10%)
+Cliff Birdian III,CliftlandsGray Grotto Gray Grotto: Depths,SpDgFiDk,1494,3,16,8,257,Metal,Metal x1 (15%) Metal x2 (10%) Metal x3 (5%)
+Eggling,CliftlandsGray Grotto,SwSpAxTh,1677,3,20,8,253,Energizing Pomegranate,Energizing Pomegranate x1 (5%)
+Giant Eagle,CliftlandsGray Grotto: Depths,BwStIcTh,2545,6,32,9,263,Energizing Pomegranate,Energizing Pomegranate x1 (5%)
+Hatchling,CliftlandsGray Grotto: Depths,SwSpAxTh,1713,3,26,8,261,Inspiriting Plum,Inspiriting Plum x1 (7%)
+Long-Eared Lloris,CliftlandsGeist Canyon: South,DgStFiWi,1733,3,21,9,266,Healing Grape,Healing Grape x1 (10%)
+Cliff Birdian IV,CliftlandsGeist Canyon: South Geist Canyon,SwSpAxTh,1522,3,15,9,258,Metal,Metal x1 (15%) Metal x2 (10%) Metal x3 (5%)
+Crawly Fledgling,CliftlandsGeist Canyon: South,SwAxFnTh,1710,3,20,9,265,Energizing Pomegranate,Energizing Pomegranate x1 (5%)
+Cliff Birdian V,CliftlandsGeist Canyon: South Geist Canyon,SwSpAxTh,1542,3,17,9,273,Metal,Metal x1 (15%) Metal x2 (10%) Metal x3 (5%)
+Raging Treant,CliftlandsGeist Canyon,AxFnFiDk,2751,6,35,10,274,Olive of Life,Olive of Life x1 (3%)
+Two-Handed Hatchling,CliftlandsGeist Canyon,SwSpAxTh,1684,3,25,9,268,Inspiriting Plum,Inspiriting Plum x1 (7%)
+Great Condor,CliftlandsGeist Canyon,SpBwFnTh,1676,3,28,9,257,Energizing Pomegranate,Energizing Pomegranate x1 (5%)
+River Froggen I,RiverlandsClearbrook Traverse,SwAxIcDk,1580,3,16,9,276,Cloth,Cloth x1 (15%) Cloth x2 (10%) Cloth x3 (5%)
+Giant Slug,RiverlandsClearbrook Traverse,DgTmIcDk,1723,3,21,9,275,Inspiriting Plum,Inspiriting Plum x1 (7%)
+River Wasp,RiverlandsClearbrook Traverse East Clearbrook Traverse,SwSpAxFi,1624,3,18,9,277,Healing Grape,Healing Grape x1 (10%)
+River Fly,RiverlandsClearbrook Traverse,SpBwIcWi,1806,3,23,9,273,Herb of Fortification,Herb of Fortification x1 (8%)
+Horse Fly,RiverlandsPath to Waterpool Caves,SpBwIcWi,1838,3,24,9,273,Herb of Fortification,Herb of Fortification x1 (8%)
+River Bug,RiverlandsPath to Waterpool Caves,SwAxStDk,1761,3,22,9,270,Herb of Awakening,Herb of Awakening x1 (8%)
+Sea Snake,RiverlandsPath to Waterpool Caves,SpAxFiTh,1655,3,20,9,270,Herb of Healing,Herb of Healing x1 (8%)
+River Froggen III,RiverlandsPath to Waterpool Caves,SwBwIcDk,1652,3,18,9,278,Cloth,Cloth x1 (15%) Cloth x2 (10%) Cloth x3 (5%)
+Thief I,RiverlandsWaterpool Caves,SwSpThDk,1652,3,23,9,270,Bottle of Poison Dust,Bottle of Poison Dust x1 (5%)
+Thief II,RiverlandsWaterpool Caves,SwBwIcDk,1728,3,25,9,271,Bottle of Blinding Dust,Bottle of Blinding Dust x1 (5%)
+Master Thief,RiverlandsWaterpool Caves,SwBwIcLt,2891,6,39,10,295,Olive of Life,Olive of Life x1 (3%)
+Thief Leader I,RiverlandsWaterpool Caves,SwSpThDk,1781,3,29,9,285,Bottle of Sanguine Dust,Bottle of Sanguine Dust x1 (5%)
+Thief Leader II,RiverlandsWaterpool Caves,SwBwIcDk,1846,3,31,9,280,Bottle of Sleeping Dust,Bottle of Sleeping Dust x1 (5%)
+Motley Slug,RiverlandsEast Clearbrook Traverse,TmFiIcLt,1691,3,21,9,283,Energizing Pomegranate,Energizing Pomegranate x1 (5%)
+River Froggen II,RiverlandsEast Clearbrook Traverse,SwBwIcDk,1580,3,16,9,258,Cloth,Cloth x1 (15%) Cloth x2 (10%) Cloth x3 (5%)
+Killer Bug,RiverlandsEast Clearbrook Traverse,SwAxTmDk,1758,3,23,9,263,Herb of Mending,Herb of Mending x1 (8%)
+Dark Roller,SunlandsSunshade Sands,SpDgThDk,1764,3,22,9,278,Herb of Healing,Herb of Healing x1 (8%)
+Army Ant,SunlandsSunshade Sands,SwDgAxDk,1887,3,24,9,270,Healing Grape,Healing Grape x1 (10%)
+Sand Lizardman I,SunlandsSunshade Sands,SwDgIcDk,1652,3,18,9,285,Stone,Stone x1 (15%) Stone x2 (10%) Stone x3 (5%)
+Sand Lizardman II,SunlandsSunshade Sands,SwDgIcDk,1671,3,20,9,269,Stone,Stone x1 (15%) Stone x2 (10%) Stone x3 (5%)
+Sand Lizardman III,SunlandsEastern Sunshade Sands,SpDgThDk,1652,3,18,9,272,Stone,Stone x1 (15%) Stone x2 (10%) Stone x3 (5%)
+Giant Scorpion,SunlandsEastern Sunshade Sands,SpTmIcWi,1702,3,20,9,284,Herb of Healing,Herb of Healing x1 (8%)
+Cactus Roller,SunlandsEastern Sunshade Sands,SpFnIcDk,1751,3,22,9,270,Inspiriting Plum,Inspiriting Plum x1 (7%)
+Dire Army Ant,SunlandsEastern Sunshade Sands,SwDgAxDk,1836,3,24,9,282,Healing Grape,Healing Grape x1 (10%)
+Flame Remnant Mk.II,SunlandsFinesand Ruins,SwSpAxIc,1710,3,24,10,282,Fire Soulstone,Fire Soulstone x1 (4%)
+Blood Remnant,SunlandsFinesand Ruins,SwSpAxIc,1776,3,27,10,279,Fire Soulstone,Fire Soulstone x1 (4%)
+Sandworm,SunlandsFinesand Ruins,SpAxWiLt,3098,6,41,11,306,Inspiriting Plum,Inspiriting Plum x1 (7%)
+Dark Remnant,SunlandsFinesand Ruins,SwSpAxLt,1871,3,31,10,280,Shadow Soulstone,Shadow Soulstone x1 (4%)
+Carnivorous Bat,SunlandsFinesand Ruins,SwSpBwIc,1952,3,33,10,291,Herb of Awakening,Herb of Awakening x1 (8%)
+Giant Falcon,HighlandsShepherd's Rock Pass,SpDgBwDk,1873,3,23,10,289,Energizing Pomegranate,Energizing Pomegranate x1 (5%)
+Rockadillo,HighlandsShepherd's Rock Pass,SwAxFnDk,1941,3,26,10,303,Healing Grape,Healing Grape x1 (10%)
+Highland Ratkin I,HighlandsShepherd's Rock Pass,SwStFnWiLt,1710,3,18,10,298,Lumber,Lumber x1 (15%) Lumber x2 (10%) Lumber x3 (5%)
+Highland Ratkin II,HighlandsShepherd's Rock Pass,SwDgBwLt,1750,3,20,10,278,Lumber,Lumber x1 (15%) Lumber x2 (10%) Lumber x3 (5%)
+Winter Wanderweed,FrostlandsFlamesgrace Wilds,SwAxStWi,1988,4,27,10,303,Herb of Awakening,Herb of Awakening x1 (8%)
+Ice Lizardman IV,FrostlandsFlamesgrace Wilds,DgAxStFiDk,1772,3,20,10,301,Stone,Stone x1 (15%) Stone x2 (10%) Stone x3 (5%)
+Hoary Howler,FrostlandsFlamesgrace Wilds,SwSpBwWi,1919,3,25,10,309,Herb of Awakening,Herb of Awakening x1 (8%)
+Frost Bear,FrostlandsFlamesgrace Wilds,SpAxFnWi,1792,3,22,10,310,Healing Grape,Healing Grape x1 (10%)
+Snow Leopard,FrostlandsPath to the Flamebearer's Shrine,SwBwFiDk,2183,4,31,12,348,Herb of Valor,Herb of Valor x1 (8%)
+Ice Lizardman V,FrostlandsPath to the Flamebearer's Shrine,DgAxStFiTh,2051,4,29,12,348,Quality Stone,Quality Stone x1 (15%) Quality Stone x2 (10%) Quality Stone x3 (5%)
+War Wolf,FrostlandsPath to the Flamebearer's Shrine,StTmFnLtDk,1940,4,23,12,348,Healing Grape (M),Healing Grape (M) x1 (8%)
+Snow Drake,FrostlandsPath to the Flamebearer's Shrine,SpBwTmTh,2033,4,25,12,348,Inspiriting Plum (M),Inspiriting Plum (M) x1 (5%)
+Mountain Goat,HighlandsValley of Death: East Valley of Death Valley of Death: West,SwSpFnLt,1887,3,25,10,293,Herb of Awakening,Herb of Awakening x1 (8%)
+Shaggy Aurochs,HighlandsValley of Death: East,SpAxTmIc,1943,3,25,10,289,Herb of Clamor,Herb of Clamor x1 (8%)
+Tempest Falcon,HighlandsValley of Death: East Valley of Death,SpDgBwWi,1829,3,22,10,302,Energizing Pomegranate,Energizing Pomegranate x1 (5%)
+Highland Ratkin III,HighlandsValley of Death: East,SwSpBwDk,1772,3,20,10,314,Lumber,Lumber x1 (15%) Lumber x2 (10%) Lumber x3 (5%)
+Highland Ratkin IV,HighlandsValley of Death Valley of Death: West,SwBwWiLt,1772,3,20,10,300,Lumber,Lumber x1 (15%) Lumber x2 (10%) Lumber x3 (5%)
+Spiked Skink,HighlandsValley of Death,SpDgStDk,3101,6,44,11,316,Inspiriting Plum,Inspiriting Plum x1 (7%)
+Highland Goat,HighlandsValley of Death Valley of Death: West,SwSpTmLt,1984,3,27,10,302,Healing Grape,Healing Grape x1 (10%)
+Highland Ratkin V,HighlandsValley of Death: West,SwBwWiLt,1815,3,22,10,292,Lumber,Lumber x1 (15%) Lumber x2 (10%) Lumber x3 (5%)
+Wind Remnant,RiverlandsStillwater Subterrane,SwSpAxTh,1842,3,21,10,297,Wind Soulstone,Wind Soulstone x1 (4%)
+Thunder Remnant,RiverlandsStillwater Subterrane Man-Eating Miser's Hideout,SwSpAxWi,1917,3,23,10,315,Thunder Soulstone,Thunder Soulstone x1 (4%)
+Light Remnant,Riverlands CoastlandsStillwater Subterrane Man-Eating Miser's Hideout,SwSpAxDk,1956,3,26,10,311,Light Soulstone,Light Soulstone x1 (4%)
+Shadow Remnant,RiverlandsStillwater Subterrane,SwSpAxLt,2038,3,29,10,321,Shadow Soulstone,Shadow Soulstone x1 (4%)
+Light Guardian,Riverlands CoastlandsCastle Riven Man-Eating Miser's Hideout,SwDgBwDk,1930,3,30,10,314,Light Soulstone,Light Soulstone x1 (4%)
+Light Sentinel,RiverlandsCastle Riven Man-Eating Miser's Hideout,SwSpAxDk,1806,3,27,10,318,Light Soulstone,Light Soulstone x1 (4%)
+Revenant,RiverlandsCastle Riven,SwBwStLtDk,3224,6,46,11,327,Olive of Life,Olive of Life x1 (3%)
+Riven Soldier I,RiverlandsCastle Riven,DgBwTmFiTh,1979,3,34,10,300,Healing Grape,Healing Grape x1 (10%)
+Riven Soldier II,RiverlandsCastle Riven,BwStTmFiTh,2110,3,37,10,306,Inspiriting Plum,Inspiriting Plum x1 (7%)
+Cliff Birdkin I,CliftlandsRoad to Castle Edoras,SwSpStTh,1920,4,28,11,333,Metal,Metal x1 (15%) Metal x2 (10%) Metal x3 (5%)
+Cliff Birdkin II,CliftlandsRoad to Castle Edoras,SwSpStTh,1997,4,32,11,316,Metal,Metal x1 (15%) Metal x2 (10%) Metal x3 (5%)
+King Condor,CliftlandsRoad to Castle Edoras,SpBwFnTh,3360,6,48,12,337,Energizing Pomegranate,Energizing Pomegranate x1 (5%)
+Cliff Birdkin III,CliftlandsRoad to Castle Edoras,SpDgAxDk,2089,4,36,11,328,Metal,Metal x1 (15%) Metal x2 (10%) Metal x3 (5%)
+Ettin Snake,CliftlandsRoad to Castle Edoras,SwDgAxFi,2141,3,39,11,310,Herb of Valor,Herb of Valor x1 (8%)
+Edoras Soldier I,CliftlandsCastle Edoras Castle Edoras: Upper Floor,DgBwStIcTh,1920,3,28,11,328,Healing Grape,Healing Grape x1 (10%)
+Edoras Soldier II,CliftlandsCastle Edoras Castle Edoras: Upper Floor,DgAxStThWi,1920,3,28,11,320,Inspiriting Plum,Inspiriting Plum x1 (7%)
+Edoras Soldier III,CliftlandsCastle Edoras Castle Edoras: Upper Floor Castle Edoras: Courtyard,SpBwStIc,1920,3,22,11,326,Herb of Valor,Herb of Valor x1 (8%)
+Edoras Knight I,CliftlandsCastle Edoras Castle Edoras: Upper Floor,AxStTmWiDk,2012,3,24,11,308,Olive of Life,Olive of Life x1 (3%)
+Edoras Knight II,CliftlandsCastle Edoras: Upper Floor,SpStTmFiIc,2096,3,28,11,319,Healing Grape,Healing Grape x1 (10%)
+Edoras Knight III,CliftlandsCastle Edoras: Courtyard,SwStFnIcTh,2135,3,30,11,333,Energizing Pomegranate,Energizing Pomegranate x1 (5%)
+Light Guardian Mk.II,CliftlandsCastle Edoras: Upper Floor,SwDgAxDk,3360,6,48,12,337,Light Soulstone,Light Soulstone x1 (4%)
+Bandit I,HighlandsCavern of Mists,SwDgWiDk,1940,4,30,11,332,Bottle of Blinding Dust,Bottle of Blinding Dust x1 (5%)
+Bandit II,HighlandsCavern of Mists,SwDgWiDk,1977,4,33,11,340,Bottle of Poison Dust,Bottle of Poison Dust x1 (5%)
+Bandit III,HighlandsCavern of Mists,SwDgThDk,2110,4,37,11,344,Bottle of Sanguine Dust,Bottle of Sanguine Dust x1 (5%)
+Wild Weasel,HighlandsCavern of Mists,DgAxIcTh,3395,6,51,12,348,Healing Grape (M),Healing Grape (M) x1 (8%)
+Blood Viper,HighlandsCavern of Mists,SwSpAxDk,2228,4,41,11,319,Herb of Healing,Herb of Healing x1 (8%)
+Wild Boar,WoodlandsVictors Hollow Trail,SwBwTmDk,2302,4,33,11,326,Inspiriting Plum (M),Inspiriting Plum (M) x1 (5%)
+Horned Howler,WoodlandsVictors Hollow Trail,SpBwFnTh,2179,4,30,11,357,Herb of Awakening,Herb of Awakening x1 (8%)
+Forest Ratkin IV,WoodlandsVictors Hollow Trail,SwAxWiLt,2028,4,24,12,343,Quality Lumber,Quality Lumber x1 (15%) Quality Lumber x2 (10%) Quality Lumber x3 (5%)
+Forest Fox,WoodlandsVictors Hollow Trail,SwDgStWi,2109,4,27,12,335,Healing Grape (M),Healing Grape (M) x1 (8%)
+Shield Wielder,WoodlandsSubterranean Arena,DgFnWi,3770,7,59,13,380,Healing Grape (M),Healing Grape (M) x1 (8%)
+Combatant (Scholar),WoodlandsSubterranean Arena,SwAxThDk,2367,4,34,12,350,Inspiriting Plum (M),Inspiriting Plum (M) x1 (5%)
+Combatant (Dancer),WoodlandsSubterranean Arena,DgBwThWi,2326,4,34,12,376,Energizing Pomegranate (M),Energizing Pomegranate (M) x1 (5%)
+Combatant (Apothecary),WoodlandsSubterranean Arena,SpDgThWi,2353,4,34,12,359,Bottle of Numbing Dust,Bottle of Numbing Dust x1 (5%)
+Combatant (Hunter),WoodlandsSubterranean Arena,SwDgThDk,2328,4,34,12,356,Healing Grape (M),Healing Grape (M) x1 (8%)
+Combatant (Thief),WoodlandsSubterranean Arena,SwSpThDk,2188,4,34,12,374,Bottle of Sanguine Dust,Bottle of Sanguine Dust x1 (5%)
+Combatant (Merchant),WoodlandsSubterranean Arena,SpAxThLt,2365,4,34,12,378,Bottle of Sleeping Dust,Bottle of Sleeping Dust x1 (5%)
+Combatant (Cleric),WoodlandsSubterranean Arena,SpAxThLt,2305,4,34,12,356,Bottle of Blinding Dust,Bottle of Blinding Dust x1 (5%)
+Creeping Treant,WoodlandsGreat Tree's Tears,SpAxFiTh,3549,7,53,12,358,Olive of Life (M),Olive of Life (M) x1 (3%)
+Assassin Bug,WoodlandsGreat Tree's Tears,SwAxTmDk,2028,4,31,12,335,Herb of Light,Herb of Light x1 (8%)
+Green Scissors,WoodlandsGreat Tree's Tears,DgAxStWi,2126,4,35,11,346,Herb of Healing,Herb of Healing x1 (8%)
+Mutant Mushroom,WoodlandsGreat Tree's Tears,SwDgAxFi,2156,4,39,11,344,Herb of Awakening,Herb of Awakening x1 (8%)
+Skulking Fungoid,WoodlandsGreat Tree's Tears,SpBwTmIc,2236,4,42,12,326,Herb of Clamor,Herb of Clamor x1 (8%)
+River Froggen IV,RiverlandsDonescu Traverse,SwStIcDk,2028,4,24,11,348,Quality Cloth,Quality Cloth x1 (15%) Quality Cloth x2 (10%) Quality Cloth x3 (5%)
+Salamander,RiverlandsDonescu Traverse,DgFnIcLt,2314,4,33,11,324,Herb of Healing,Herb of Healing x1 (8%)
+Woolly Spider,RiverlandsDonescu Traverse,SwAxStTh,2166,4,30,11,345,Energizing Pomegranate (M),Energizing Pomegranate (M) x1 (5%)
+Savage Scorpion,RiverlandsDonescu Traverse,SpTmIcWi,2100,4,27,11,330,Herb of Healing,Herb of Healing x1 (8%)
+Rock Tortoise,RiverlandsEast Cyphlo Banks Cyphlo Banks,SwBwFnLt,3770,7,59,13,380,Olive of Life (M),Olive of Life (M) x1 (3%)
+Barnacle Tortoise,RiverlandsEast Cyphlo Banks Cyphlo Banks,SwAxStWi,2154,5,34,12,351,Herb of Fortification,Herb of Fortification x1 (8%)
+Sea Slug,RiverlandsEast Cyphlo Banks Cyphlo Banks,TmFiWiDk,2180,4,38,12,348,Healing Grape (M),Healing Grape (M) x1 (8%)
+River Froggen V,RiverlandsEast Cyphlo Banks Cyphlo Banks,SwStIcDk,2367,4,43,12,374,Quality Cloth,Quality Cloth x1 (15%) Quality Cloth x2 (10%) Quality Cloth x3 (5%)
+Collared Salamander,RiverlandsEast Cyphlo Banks Cyphlo Banks,DgBwIcLt,2378,4,47,12,347,Inspiriting Plum (M),Inspiriting Plum (M) x1 (5%)
+Light Elemental,RiverlandsMisty Falls,AxTmWiDk,3994,7,63,14,401,Light Soulstone (M),Light Soulstone (M) x1 (4%)
+River Frogking I,RiverlandsMisty Falls,SwStWiDk,2282,5,37,13,394,Quality Cloth,Quality Cloth x1 (15%) Quality Cloth x2 (10%) Quality Cloth x3 (5%)
+Slayer Bug,RiverlandsMisty Falls,SwAxStDk,2367,4,41,13,381,Energizing Pomegranate (M),Energizing Pomegranate (M) x1 (5%)
+Giant Gator,RiverlandsMisty Falls,SpAxThLt,2413,4,46,13,392,Healing Grape (M),Healing Grape (M) x1 (8%)
+Light Wisp,RiverlandsMisty Falls,TmFnIcDk,2538,4,51,13,397,Light Soulstone (M),Light Soulstone (M) x1 (4%)
+Test Subject (Beast),FrostlandsCathedral of Tytos: Underground Emberglow Laboratory: Inner Chambers,SwDgStFi,2154,4,34,12,361,Healing Grape (M),Healing Grape (M) x1 (8%)
+Test Subject (Insect),FrostlandsCathedral of Tytos: Underground Emberglow Laboratory: Inner Chambers,SwSpAxFi,2255,4,38,12,344,Olive of Life (M),Olive of Life (M) x1 (3%)
+Test Subject (Bandit),FrostlandsCathedral of Tytos: Underground Emberglow Laboratory: Inner Chambers,SwDgLtDk,2355,4,43,12,359,Bottle of Poison Dust,Bottle of Poison Dust x1 (5%)
+Test Subject (Thief),FrostlandsCathedral of Tytos: Underground,SwBwThDk,2417,4,47,12,371,Bottle of Numbing Dust,Bottle of Numbing Dust x1 (5%)
+Manticore Subject,FrostlandsEmberglow Laboratory: Inner Chambers,SwStFnWi,3770,7,59,13,380,Energizing Pomegranate (M),Energizing Pomegranate (M) x1 (5%)
+Ivory Scorpion,SunlandsSufrataljah Sands,SpFnIcWi,2360,4,30,13,372,Herb of Healing,Herb of Healing x1 (8%)
+Assassin Bug (Silversand),SunlandsSufrataljah Sands,SwAxIcTh,2460,4,33,13,395,Energizing Pomegranate (M),Energizing Pomegranate (M) x1 (5%)
+Ivory Roller,SunlandsSufrataljah Sands,SpDgThDk,2593,4,37,13,398,Healing Grape (M),Healing Grape (M) x1 (8%)
+Silversand Lizardman I,SunlandsSufrataljah Sands,SpFnIcWi,2709,4,41,13,407,Quality Stone,Quality Stone x1 (15%) Quality Stone x2 (10%) Quality Stone x3 (5%)
+Insurgent (Staff),SunlandsSufrataljah: Palace Sufrataljah: Palace - Upper Floor,SpAxBwThLt,2440,4,32,14,383,Healing Grape Bunch,Healing Grape Bunch x1 (3%)
+Insurgent (Axe),SunlandsSufrataljah: Palace Sufrataljah: Palace - Upper Floor,SwSpBwThLt,2552,4,35,14,393,Inspiriting Plum Basket,Inspiriting Plum Basket x1 (3%)
+Insurgent (Fan),SunlandsSufrataljah: Palace Sufrataljah: Palace - Upper Floor,SpDgBwThLt,2679,4,40,14,413,Energizing Pomegranate (L),Energizing Pomegranate (L) x1 (5%)
+Silver Wind Sentinel,SunlandsSufrataljah: Palace Sufrataljah: Palace - Upper Floor,SwAxThDk,2758,4,43,14,392,Wind Soulstone (L),Wind Soulstone (L) x1 (4%)
+Gold Flame Guardian,SunlandsSufrataljah: Palace - Upper Floor,SwAxIcDk,4270,7,70,15,422,Fire Soulstone (L),Fire Soulstone (L) x1 (4%)
+Barbed Fish,CoastlandsOutersea,SpDgBwTh,2360,4,30,13,380,Energizing Pomegranate (M),Energizing Pomegranate (M) x1 (5%)
+Sea Dragon,CoastlandsOutersea,AxStFiDk,2444,4,33,13,390,Healing Grape (M),Healing Grape (M) x1 (8%)
+Dire Blue Jellyfish,CoastlandsOutersea,SpDgFiLt,2512,4,37,13,387,Olive of Life (M),Olive of Life (M) x1 (3%)
+Maneater,CoastlandsOutersea,AxStThLt,2692,5,41,13,387,Inspiriting Plum (M),Inspiriting Plum (M) x1 (5%)
+Duca,CoastlandsShipwreck Island,DgAxBwFi,2658,4,38,15,413,Energizing Pomegranate (M),Energizing Pomegranate (M) x1 (5%)
+Blue Betta,CoastlandsShipwreck Island,SpDgThDk,2689,4,42,15,441,Healing Grape (M),Healing Grape (M) x1 (8%)
+Landwalker,CoastlandsShipwreck Island,DgAxFiLt,2839,4,47,15,429,Olive of Life (M),Olive of Life (M) x1 (3%)
+Reptalion,CoastlandsShipwreck Island,AxStFiDk,2991,5,51,15,435,Energizing Pomegranate (L),Energizing Pomegranate (L) x1 (5%)
+Stormy Sea Birdian I,CoastlandsGrandport Coast,SwSpTmThDk,2360,4,30,13,375,Quality Metal,Quality Metal x1 (15%) Quality Metal x2 (10%) Quality Metal x3 (5%)
+Black Scissors,CoastlandsGrandport Coast,DgAxStWi,2475,4,33,13,395,Herb of Healing,Herb of Healing x1 (8%)
+Kingfisher,CoastlandsGrandport Coast,SpBwFnWi,2526,4,37,13,381,Inspiriting Plum (M),Inspiriting Plum (M) x1 (5%)
+Stormy Sea Birdian II,CoastlandsGrandport Coast,SwSpTmThDk,2637,4,41,13,399,Quality Metal,Quality Metal x1 (15%) Quality Metal x2 (10%) Quality Metal x3 (5%)
+Warrior Bones,CoastlandsGrandport Sewers Grandport Sewers: Depths,AxFnFiLt,2440,4,32,14,420,Bottle of Numbing Dust,Bottle of Numbing Dust x1 (5%)
+Bandit Bones II,CoastlandsGrandport Sewers Grandport Sewers: Depths,AxStThLt,2523,4,35,14,415,Herb of Valor,Herb of Valor x1 (8%)
+Davy Bones,CoastlandsGrandport Sewers Grandport Sewers: Depths,AxStWiLt,2678,4,40,14,380,Herb of Fortification,Herb of Fortification x1 (8%)
+Gooey Slug,CoastlandsGrandport Sewers,DgTmFnLt,2729,4,43,14,391,Herb of Valor,Herb of Valor x1 (8%)
+Dark Elemental,CoastlandsGrandport Sewers: Depths,TmFnFiLt,2721,4,56,14,387,Shadow Soulstone (L),Shadow Soulstone (L) x1 (4%)
+Animated Armor,CoastlandsGrandport Sewers: Depths,SwAxFiLt,4270,7,70,15,422,Herb of Vitality,Herb of Vitality x1 (8%)
+Flatlands Frogking I,FlatlandsWest Theatropolis Plains Atlasdam Flats,DgBwStIcDk,2443,5,33,13,400,Quality Cloth,Quality Cloth x1 (15%) Quality Cloth x2 (10%) Quality Cloth x3 (5%)
+Dire Ash Raven,FlatlandsWest Theatropolis Plains Atlasdam Flats,SpDgBwWi,2497,4,37,13,402,Energizing Pomegranate (M),Energizing Pomegranate (M) x1 (5%)
+Shaggy Spider,FlatlandsWest Theatropolis Plains,DgAxStThLt,2677,4,41,13,398,Herb of Healing,Herb of Healing x1 (8%)
+Flatlands Froggen V,FlatlandsWest Theatropolis Plains Atlasdam Flats,DgBwIcLt,2360,4,30,13,395,Quality Cloth,Quality Cloth x1 (15%) Quality Cloth x2 (10%) Quality Cloth x3 (5%)
+Mammoth Sheep,FlatlandsAtlasdam Flats,SwBwFnDk,2696,4,41,13,372,Herb of Awakening,Herb of Awakening x1 (8%)
+Snowstorm Mushroom,FrostlandsValley of the Flame,DgAxTmFiLt,4270,7,70,15,422,Olive of Life (M),Olive of Life (M) x1 (3%)
+Ice Lizardman VI,FrostlandsValley of the Flame Path to the Cave Of Origin Cave Of Origin,DgAxStFiDk,2440,4,41,14,413,Quality Stone,Quality Stone x1 (15%) Quality Stone x2 (10%) Quality Stone x3 (5%)
+Ice Lizardking II,FrostlandsValley of the Flame Path to the Cave Of Origin Cave Of Origin,SpDgFiDk,2468,5,46,13,402,Quality Stone,Quality Stone x1 (15%) Quality Stone x2 (10%) Quality Stone x3 (5%)
+Blue Bull,FrostlandsValley of the Flame Path to the Cave Of Origin,SwTmFnLt,2587,4,52,13,420,Olive of Life (M),Olive of Life (M) x1 (3%)
+Plains Drake,FrostlandsValley of the Flame Path to the Cave Of Origin,SpBwFi,2727,4,56,13,415,Herb of Valor,Herb of Valor x1 (8%)
+Hoary Bear,FrostlandsCave Of Origin,SpAxFiWi,4270,7,70,15,422,Healing Grape Bunch,Healing Grape Bunch x1 (3%)
+Ice Sentinel Mk.II,FrostlandsCave Of Origin,SwSpAxFi,2782,4,56,13,411,Ice Soulstone (L),Ice Soulstone (L) x1 (4%)
+Ice Remnant Mk.II,FrostlandsCave Of Origin,SwSpAxFi,2670,4,52,13,390,Ice Soulstone (L),Ice Soulstone (L) x1 (4%)
+Bodyguard II,WoodlandsHerminia's Former Manse,SpAxBwIcDk,2671,4,52,14,438,Bottle of Blinding Dust,Bottle of Blinding Dust x1 (5%)
+Sentinel Mk.III,WoodlandsHerminia's Former Manse,SwFnLtDk,2578,4,46,14,414,Almighty Soulstone,Almighty Soulstone x1 (3%)
+Remnant Mk.II,WoodlandsHerminia's Former Manse,SwSpAxFiIc,4512,8,78,15,443,Almighty Soulstone,Almighty Soulstone x1 (3%)
+Oskha's Minion,WoodlandsHerminia's Former Manse,SwAxBwWiDk,2763,4,58,14,399,Herb of Healing,Herb of Healing x1 (8%)
+Silversand Lizardman II,SunlandsEternal Quicksand,SpFnIcWi,2578,4,36,14,408,Quality Stone,Quality Stone x1 (15%) Quality Stone x2 (10%) Quality Stone x3 (5%)
+Silversand Lizardman III,SunlandsEternal Quicksand,SpFnIcWi,2635,4,40,14,400,Quality Stone,Quality Stone x1 (15%) Quality Stone x2 (10%) Quality Stone x3 (5%)
+Whiteworm,SunlandsEternal Quicksand,SpAxWiLt,2749,4,44,14,432,Healing Grape Bunch,Healing Grape Bunch x1 (3%)
+Overlord of the Flies,SunlandsEternal Quicksand,SpBwIcWi,2963,4,48,14,431,Olive of Life (M),Olive of Life (M) x1 (3%)
+Light Revenant,SunlandsGolden Palace: Upper Floor Golden Palace: Lower Floor,SwBwStDk,4800,8,87,16,464,Light Soulstone (L),Light Soulstone (L) x1 (4%)
+Skull Roller,SunlandsGolden Palace: Upper Floor Golden Palace: Lower Floor,SpFnIcDk,2742,4,52,15,429,Herb of Healing,Herb of Healing x1 (8%)
+Brigand Bones II,SunlandsGolden Palace: Upper Floor Golden Palace: Middle Floor,AxStFiLt,2844,4,44,15,450,Herb of Valor,Herb of Valor x1 (8%)
+Ivory Guardian,SunlandsGolden Palace: Upper Floor Golden Palace: Middle Floor,SwSpIcLt,2891,4,50,15,422,Almighty Soulstone,Almighty Soulstone x1 (3%)
+Ivory Curator,SunlandsGolden Palace: Upper Floor,SpBwThLt,3129,4,70,15,424,Almighty Soulstone,Almighty Soulstone x1 (3%)
+Fierce Fly,SunlandsGolden Palace: Middle Floor Golden Palace: Lower Floor,SpBwIcWi,2742,4,40,15,449,Herb of Valor,Herb of Valor x1 (8%)
+Ivory Remnant,SunlandsGolden Palace: Middle Floor Golden Palace: Lower Floor,SwSpAxDk,2928,4,64,15,443,Almighty Soulstone,Almighty Soulstone x1 (3%)
+Gold Remnant,SunlandsGolden Palace: Lower Floor,SwSpAxLt,3145,4,70,15,446,Almighty Soulstone,Almighty Soulstone x1 (3%)
+Emerald Direwolf,PrologueCerulean Caverns,SwBwStIcWiDk,4000,10,20,7,393,-,Healing Grape x1 (100%)
+Scarlet Wing,PrologueWishvale,SwDgBwStLt,500,2,7,3,105,-,-
+Scarlet Wings Corporal,PrologueWishvale Trail,SwAxBwStIcTh,3500,5,36,11,657,-,Olive of Life x1 (100%)
+Scarlet Wing,PrologueWishvale Trail,SwDgBwStLt,750,2,0,0,0,-,-
+Spiked Skink,Kindlers Ch. 1Snowshard Grotto,SwDgBwTmTh,1300,4,6,1,70,Inspiriting Plum,Inspiriting Plum x1 (100%)
+Burly Blackrobe,Master of Wealth Ch. 1Valore: Main Boulevard,SwDgAxBwIc,1500,5,21,3,242,Fortifying Nut,Fortifying Nut x1 (100%)
+Blackrobe,Master of Wealth Ch. 1Valore: Main Boulevard,SpDgStTmFiWi,300,3,0,0,0,-,-
+Captain Tristan,Master of Wealth Ch. 1Herminia's Manse: Entrance,SpDgBwFiDk,10609,9,40,17,1217,Old Armor,Old Armor x1 (100%)
+Mercenary,Master of Wealth Ch. 1Herminia's Manse: Entrance,SwDgIcThLt,2652,4,0,0,0,-,-
+Abnormal Ruffian,Master of Power Ch. 1Emberglow: East District,SwDgBwStTmLt,4000,5,21,10,737,Nourishing Nut,Nourishing Nut x1 (100%)
+Al the Servant,Master of Power Ch. 1Emberglow Laboratory,SwDgAxStWiLt,8000,8,40,17,1215,Protective Earring,Protective Earring x1 (100%)
+Aide (Vanguard),Master of Fame Ch. 1Amphitheatre: Dressing Room,SwDgStTmIcDk,3500,5,40,17,1211,Stone Rod,Stone Rod x1 (100%)
+Aide (Rearguard),Master of Fame Ch. 1Amphitheatre: Dressing Room,SpAxBwTmLtDk,3500,4,0,0,0,-,-
+Sonia,Master of Wealth Ch. 2Subterranean Snow Ruins,SwAxTmThWi,20400,15,108,28,1972,HP Thief Mastery,HP Thief Mastery x1 (100%)
+Jurgen,Master of Power Ch. 2Emberglow Slopes,SwAxBwTmDk,9882,13,108,28,1970,Rehabilitate Mastery,Rehabilitate Mastery x1 (100%)
+Scarlet Wing,Master of Power Ch. 2Emberglow Slopes,DgAxTmFnIc,5967,6,0,0,0,-,-
+Scarlet Wing,Master of Power Ch. 2Emberglow Slopes,DgAxTmFnIc,354,4,0,0,0,-,-
+Scarlet Wing,Master of Power Ch. 2Emberglow Slopes,DgAxTmFnIc,384,4,0,0,0,-,-
+Francesca the Actress,Master of Fame Ch. 2Auguste's Villa,SwDgBwTmFiTh,20000,14,108,28,1998,Song of Nightfall Mastery,Song of Nightfall Mastery x1 (100%)
+Rosso,Master of Wealth Ch. 3Valore: Main Boulevard,SwAxStThWi,17136,14,71,33,2404,Tough Nut,Tough Nut x1 (100%)
+Lady Herminia,Master of Wealth Ch. 3Herminia's Manse,DgAxTmThDk,14469,12,0,0,0,-,-
+Lady In Waiting,Master of Wealth Ch. 3Herminia's Manse,AxBwStFnWi,5883,8,0,0,0,-,-
+"Herminia, The Huntress",Master of Wealth Ch. 3Herminia's Manse,DgAxTmThDk,23940,15,215,46,5283,Radiant Arrow Mastery,Radiant Arrow Mastery x1 (100%)
+Lady Herminia,Master of Wealth Ch. 3Herminia's Manse,DgAxTmThDk,19950,12,0,0,0,-,-
+Lady In Waiting,Master of Wealth Ch. 3Herminia's Manse,AxBwStFnWi,8575,8,0,0,0,-,-
+"Herminia, The Huntress",Master of Wealth Ch. 3Herminia's Manse,DgAxTmThDk,29900,17,215,46,5353,Radiant Arrow Mastery,Radiant Arrow Mastery x1 (100%)
+Manifestation of Mental Decay,Master of Wealth Ch. 3Herminia's Manse,SwAxTmThDk,1830,12,0,0,0,-,-
+Manifestation of Mental Decay,Master of Wealth Ch. 3Herminia's Manse,SwAxTmThDk,2030,8,0,0,0,-,-
+Snow Yak,Master of Power Ch. 3Emberglow Slopes,SwAxFiLt,7728,10,36,10,355,Ice Soulstone (M),Ice Soulstone (M) x1 (100%)
+Jurgen,Master of Power Ch. 3Emberglow Slopes,SwAxBwTmDk,14000,16,118,33,2335,Invigorating Nut,Invigorating Nut x1 (100%)
+Commander Tytos,Master of Power Ch. 3Cathedral of Tytos,SpDgBwWiLt,16975,17,0,0,0,-,-
+"Tytos, The Thunderblade",Master of Power Ch. 3Cathedral of Tytos,SpDgBwWiLt,27604,19,215,46,5283,Brutal Sweep Mastery,Brutal Sweep Mastery x1 (100%)
+Commander Tytos,Master of Power Ch. 3Cathedral of Tytos,SpDgBwWiLt,20608,17,0,0,0,-,-
+"Tytos, The Thunderblade",Master of Power Ch. 3Cathedral of Tytos,SpDgBwWiLt,29078,19,215,46,5353,Brutal Sweep Mastery,Brutal Sweep Mastery
+Auguste the Playwright,Master of Fame Ch. 3Amphitheatre: Backstage,SwSpAxIcDk,17264,13,0,0,0,-,-
+"Auguste, the Prince of Thieves",Master of Fame Ch. 3Amphitheatre: Backstage,SwSpAxIcThDk,19980,15,215,46,5283,Blade of Vengeance Mastery,Blade of Vengeance Mastery x1 (100%)
+Auguste the Playwright,Master of Fame Ch. 3Amphitheatre: Backstage,SwSpAxIcDk,20125,13,0,0,0,-,-
+"Auguste, the Prince of Thieves",Master of Fame Ch. 3Amphitheatre: Backstage,SwSpAxIcDk,21090,15,215,46,5353,Blade of Vengeance Mastery,Blade of Vengeance Mastery x1 (100%)
+Ruinous Rancor,Master of Fame Ch. 3Amphitheatre: Backstage,SwAxStIcDk,1560,6,0,0,0,-,-
+Sazantos,FinaleWishvale Trail,SpAxStIcDk,28274,13,179,44,3114,Healing Grape Bunch,Healing Grape Bunch x1 (100%)
+Ring-Sealed Beast,FinaleIsle of Orsa: Altar,SwSpAxStWiLt,19496,18,190,46,3394,Protective Cuffs,Protective Cuffs x1 (100%)
+Mesara the Thief,Master of All Ch. 1Gray Grotto: Depths,SpAxTmFiLt,23000,11,204,48,3451,Iron Vest,Iron Vest x1 (100%)
+Thief,Master of All Ch. 1Gray Grotto: Depths,SpAxBwFnThLt,7000,6,0,0,0,-,-
+Thief,Master of All Ch. 1Gray Grotto: Depths,SpAxBwFnThLt,7000,6,0,0,0,-,-
+M'suhi the Viper,Master of All Ch. 2Geist Canyon,BwStFnFiLt,26000,14,218,50,3475,Serpent's Fang Mastery,Serpent's Fang Mastery x1 (100%)
+Thief,Master of All Ch. 2Geist Canyon,SpAxBwFnThLt,7000,5,0,0,0,-,-
+Thief,Master of All Ch. 2Geist Canyon,SpAxBwFnThLt,7000,5,0,0,0,-,-
+Edoras Infantryman I,Master of All Ch. 3Cragspear: Slums,SpStTmTh,3172,5,51,15,547,Nourishing Nut (M),Healing Grape (M) x1 (100%)
+Edoras Infantryman II,Master of All Ch. 3Cragspear: Slums,SpAxBwWi,3172,5,51,15,549,Invigorating Nut (M),Inspiriting Plum (M) x1 (100%)
+Gimel the Brigand Leader,Master of All Ch. 3Waterpool Caves,AxBwStWiDk,28000,10,231,51,3803,Herb of Clamor,Herb of Clamor x1 (100%)
+Thief,Master of All Ch. 3Waterpool Caves,SwAxTmFiTh,7500,6,0,0,0,-,-
+Thief,Master of All Ch. 3Waterpool Caves,SwAxTmFiTh,7500,6,0,0,0,-,-
+Desert Lizardking I,Kindlers Ch. 3Finesand Ruins,SpDgTmFnWiDk,8000,6,39,11,383,Olive of Life,-
+Desert Lizardking,Kindlers Ch. 3Finesand Ruins,SpDgTmFnWiDk,8000,6,0,0,0,-,-
+Lizardmen Leader,Kindlers Ch. 3Finesand Ruins,SwBwStIcDk,25000,17,147,40,3062,Heavy Axe,Heavy Axe x1 (100%)
+Emerald Direwolf,Kindlers Ch. 5Path to the Flamebearer's Shrine,SwBwStIcWiDk,58893,10,0,0,0,-,-
+Emerald Direwolf,Kindlers Ch. 5Path to the Flamebearer's Shrine,SwBwStIcWiDk,58893,10,327,46,3484,Maiming Bite Mastery,Maiming Bite Mastery x1 (100%)
+Cerro the Emissary,Master of All Ch. 4Sunshade Sands,SpAxFnFiDk,41580,14,256,53,3854,Healing Grape Bunch,Triple Strike Mastery x1 (100%)
+Gonzalez the Ironarm,Master of All Ch. 5Valley of Death,SwDgTmIcWi,34188,14,171,43,3350,Smite of Fury Mastery,Smite of Fury Mastery x1 (100%)
+General Krauser,Master of All Ch. 5Valley of Death: West,SwAxFnThDk,37488,10,285,57,4014,Dragon's Scarf,Dragon's Scarf x1 (100%)
+General's Subordinate,Master of All Ch. 5Valley of Death: West,SpAxStFiWi,5070,5,0,0,0,-,-
+General's Subordinate,Master of All Ch. 5Valley of Death: West,SpAxStFiWi,5070,5,0,0,0,-,-
+King Pardis III,Master of All Ch. 5Valley of Death: West,SwDgStIcLt,100000,13,0,0,0,-,-
+Mysterious Assassin,Master of All Ch. 6Cragspear,DgBwTmFiLt,27783,8,180,59,4175,Olive of Life (M),Olive of Life (M) x1 (100%)
+Edoras Soldier,Master of All Ch. 6Cragspear,SpBwStTh,5450,7,0,0,0,Herb of Vitality,-
+Edoras Soldier,Master of All Ch. 6Cragspear,SpBwStTh,5450,7,0,0,0,Herb of Vitality,-
+Edoras Soldier,Master of All Ch. 6Cragspear,SpBwStTh,5450,7,0,0,0,Herb of Vitality,-
+Edoras Defender of Wealth,Master of All Ch. 6Cragspear,SwDgAxFiDk,47154,11,0,0,0,-,-
+Edoras Defender of Fame,Master of All Ch. 6Cragspear,SpTmFnIcWi,47154,11,0,0,0,-,-
+Edoras Defender of Power,Master of All Ch. 6Cragspear,AxBwStThLt,47154,11,0,0,0,-,-
+Gonska the Jester,Master of All Ch. 7Castle Riven,SwSpDgAxBwStIcLt,54873,11,327,60,4384,Arcane Explosion Mastery,Arcane Explosion Mastery x1 (100%)
+General Krauser,Master of All Ch. 8Cragspear,SwAxFnThDk,49600,12,342,62,4520,Counter Position Mastery,Counter Position Mastery x1 (100%)
+General's Subordinate,Master of All Ch. 8Cragspear,SpAxStFiWi,9842,7,0,0,0,-,-
+General's Subordinate,Master of All Ch. 8Cragspear,SpAxStFiWi,9842,7,0,0,0,-,-
+Edoras Defender of Wealth,Master of All Ch. 8Castle Edoras,SwDgAxFiDk,47154,11,131,34,999,-,Inspiriting Plum (M) x1 (100%)
+Edoras Defender of Fame,Master of All Ch. 8Castle Edoras,SpTmFnIcWi,47154,11,131,34,983,-,Olive of Life (M) x1 (100%)
+Edoras Defender of Power,Master of All Ch. 8Castle Edoras,AxBwStThLt,47154,11,131,34,963,-,Healing Grape Bunch x1 (100%)
+King Pardis III,Master of All Ch. 8Castle Edoras,SwSpDgAxBwStTmFnFiIcThWiLt,52640,99,0,0,0,Olive of Life (M),-
+Pardis the Scholarking,Master of All Ch. 8Castle Edoras,SwSpDgAxBwStTmFnFiIcThWiLt,84194,15,0,0,0,Reinvigorating Jam,-
+Master of All,Master of All Ch. 8Castle Edoras,SwSpDgAxBwStTmFnFiIcThWiLt,120995,18,616,78,8750,Elemental Expertise Mastery,Elemental Expertise Mastery x1 (100%)
+Sazantos,FinaleIsle of Orsa: Depths,SpAxStIcDk,28496,19,366,64,4561,Flameguard's Charm,Flameguard's Charm x1 (100%)
+Blackrobe (Axe),Bestower of Wealth PrologueHerminia's Manse: Entrance,SwBwFnFiTh,9044,4,246,39,1448,Critical Nut (M),Critical Nut (M) x1 (100%)
+Blackrobe (Bow),Bestower of Wealth PrologueHerminia's Manse: Entrance,SpDgTmIcLt,9101,5,0,0,0,-,-
+Blackrobe (Dagger),Bestower of Wealth PrologueHerminia's Manse: Entrance,SwSpAxThDk,9025,5,0,0,0,-,-
+Foreign Emissary (Circle Blade),Bestower of Power PrologueCastle Edoras Gate,SwAxTmIcLt,28000,8,123,34,2384,Slippery Nut (M),Slippery Nut (M) x1 (100%)
+Foreign Emissary (Staff),Bestower of Power PrologueCastle Edoras Gate,SpAxBwIcDk,32000,11,123,34,2465,-,-
+Black Scarlet (Polearm),Bestower of Fame PrologueEmberglow,SwDgStFiWi,28000,8,123,34,2431,Resistant Nut (M),Resistant Nut (M) x1 (100%)
+Black Scarlet (Hammer),Bestower of Fame PrologueEmberglow,SwDgTmFiDk,26000,11,123,34,2450,-,-
+Delvecchio,Bestower of Wealth Ch. 1Victors Hollow: Old Quarter,SpBwStWiLt,36380,9,410,68,4882,Inspiriting Plum Basket,Inspiriting Plum Basket x1 (100%)
+Delvecchio's Lackey (Axe),Bestower of Wealth Ch. 1Victors Hollow: Old Quarter,SwBwFnFiTh,9044,5,0,0,0,-,-
+Delvecchio's Lackey (Bow),Bestower of Wealth Ch. 1Victors Hollow: Old Quarter,SpDgTmIcLt,9101,6,0,0,0,-,-
+Delvecchio's Lackey (Dagger),Bestower of Wealth Ch. 1Victors Hollow: Old Quarter,SwSpAxThDk,9025,6,0,0,0,-,-
+Mandarino,Bestower of Wealth Ch. 1Subterranean Arena,SwDgAxStFiIcThWiDk,46173,12,222,36,2601,Champion's Charm,Champion's Charm x1 (100%)
+Remone,Bestower of Wealth Ch. 1Subterranean Arena,SwDgAxStFiIcThWiDk,46173,12,222,36,2637,-,-
+Cavalry (Bow),Bestower of Power Ch. 1Cyphlo Banks,SpTmFnFiWi,13500,8,66,13,1005,Critical Nut (M),-
+Cavalry (Polearm),Bestower of Power Ch. 1Cyphlo Banks,BwTmFnFiWi,12500,7,66,13,1005,Fortifying Nut (M),-
+Captain Na'gu,Bestower of Power Ch. 1Cyphlo Banks,SwBwFnFiIcThWiLtDk,49300,12,267,53,4021,Beastly Scarf,Beastly Scarf x1 (100%)
+Empress Tatloch,Bestower of Power Ch. 1Cyphlo Banks,SpAxStTh,150000,25,444,71,5266,-,-
+Cavalry (Bow),Bestower of Power Ch. 1Cyphlo Banks,SpTmFnFiWi,15000,7,0,0,0,-,-
+Cavalry (Polearm),Bestower of Power Ch. 1Cyphlo Banks,BwTmFnFiWi,14000,8,0,0,0,-,-
+Monster (Townsperson),Bestower of Fame Ch. 1Cathedral of Tytos: Entrance,SwBwTmWiDk,49868,18,106,19,1490,Tough Nut (M),-
+Scarlet Wing,Bestower of Fame Ch. 1Cathedral of Tytos,SpDgBwFiLt,11781,7,56,12,358,-,-
+Scarlet Wing,Bestower of Fame Ch. 1Cathedral of Tytos,SpDgBwFiLt,9537,6,42,9,269,-,-
+Scarlet Wing,Bestower of Fame Ch. 1Cathedral of Tytos,SpDgBwFiLt,7293,6,42,9,269,-,-
+Monster (Man),Bestower of Fame Ch. 1Emberglow Laboratory: Inner Chambers,DgBwStFiLt,39479,15,106,19,1457,Healing Grape (M),-
+Monster (Woman),Bestower of Fame Ch. 1Emberglow Laboratory: Inner Chambers,SwSpTmIcLt,28611,14,106,19,1448,Inspiriting Plum (M),-
+Monaris the Monstrous,Bestower of Fame Ch. 1Emberglow Laboratory: Inner Chambers,SwAxFnThDk,77220,20,444,71,5064,Rosary of Redemption,Rosary of Redemption x1 (100%)
+Lookout (Whip),Bestower of Wealth Ch. 2Sufrataljah: Palace Entrance,SpBwTmIcTh,13272,8,56,15,556,Inspiriting Plum (M),-
+Lookout (Polearm),Bestower of Wealth Ch. 2Sufrataljah: Palace Entrance,SwAxTmIcWi,10910,9,56,15,584,Olive of Life (M),-
+Judah the Believer,Bestower of Wealth Ch. 2Sufrataljah: Palace - Upper Floor,DgBwStWiDk,42268,16,588,80,5925,Shadow of Remorse Mastery,Shadow of Remorse Mastery x1 (100%)
+Judah's Aide (Axe),Bestower of Wealth Ch. 2Sufrataljah: Palace - Upper Floor,SwStFnFiDk,12250,12,0,0,0,-,-
+Judah's Aide (Fan),Bestower of Wealth Ch. 2Sufrataljah: Palace - Upper Floor,SpBwTmThDk,11625,11,0,0,0,-,-
+G'roha Commander,Bestower of Power Ch. 2Grandport Sewers: Depths,SpAxIcDk,60000,17,389,60,4634,Refreshing Jam,-
+G'roha Soldier,Bestower of Power Ch. 2Grandport Sewers: Depths,BwTmFnFiWi,16500,11,0,0,0,-,-
+Pelagia the Conjurer,Bestower of Power Ch. 2Grandport Bazaar,SwSpDgAxBwStTmFnFiIcThLt,113878,18,588,80,5777,Quadruple Slam Mastery,Quadruple Slam Mastery x1 (100%)
+Elite Black Scarlet,Bestower of Fame Ch. 2Atlasdam Palace Gate,SpStFnIcDk,28864,10,168,47,1719,Energizing Pomegranate (M),-
+Monster (Man),Bestower of Fame Ch. 2Flamesgrace Cathedral,DgBwStFiLt,63420,15,0,0,0,Healing Grape (M),-
+Monster (Woman),Bestower of Fame Ch. 2Flamesgrace Cathedral,SwSpTmIcLt,58212,14,0,0,0,Inspiriting Plum (M),-
+Monster (Black Scarlet),Bestower of Fame Ch. 2Flamesgrace Cathedral,SpBwTmFn,97395,22,317,59,4457,Refreshing Jam,-
+Guardian of the Tainted Flame,Bestower of Fame Ch. 2Cave Of Origin,DgAxStIcWi,95094,22,588,80,5643,Flash of Malice Mastery,Flash of Malice Mastery x1 (100%)
+Dark Wisp of Ruin,Bestower of Fame Ch. 2Cave Of Origin,,13156,0,0,0,0,-,-
+Dark Wisp of Death,Bestower of Fame Ch. 2Cave Of Origin,,7974,0,0,0,0,-,-
+Oskha the Have-Not,Bestower of Wealth Ch. 3Herminia's Former Manse,DgTmFnIcWiDk,84586,20,716,87,6177,-,-
+Oskha the Have-Not,Bestower of Wealth Ch. 3Silver Spring,DgTmFnIcWiDk,87507,20,0,0,0,-,-
+Altered Ivory Remnant,Bestower of Wealth Ch. 3Silver Spring,DgFnWiDk,13000,8,0,0,0,-,-
+Altered Gold Remnant,Bestower of Wealth Ch. 3Silver Spring,DgStIcDk,13000,8,0,0,0,-,-
+Oskha the Trader,Bestower of Wealth Ch. 3Silver Spring,DgTmFnIcDk,238602,20,1203,109,12790,Twin Strike Mastery,Twin Strike Mastery x1 (100%)
+Ocean Octopuff Traveler,CoastlandsMiddlesea / Outersea,SwDgAxSt,5,2,500,300,1500,Octopus Suction Cup,Octopus Suction Cup x1 (5%)
+Cait,AnyLow Level,SwDgAxSt,5,2,1000,150,3000,Cat Whisker,Cat Whisker x1 (5%)
+Cultured Cait,AnyMid Level,SwDgAxSt,8,4,1250,400,10000,Cat Whisker,Cat Whisker x1 (5%)
+Chubby Cait,AnyHigher Level,SwDgAxSt,80,4,2000,1000,50000,Cat Whisker,Cat Whisker x1 (5%)
+Acdam,An Encounter with TressaTheatropolis,SpAxBwIcWi,8600,8,117,33,2562,Bottle of Numbing Dust,-
+Acdam Member,An Encounter with TressaTheatropolis,SpAxBwIcWi,3000,4,0,0,0,-,-
+Dreige,An Encounter with TherionGray Grotto,SwDgAxFiTh,18450,12,143,37,2723,Slippery Nut (M),Tri-Edge Mastery x1 (100%)
+Dreige's Lackey,An Encounter with TherionGray Grotto,SwDgAxFiTh,5000,5,0,0,0,-,-
+The Big 'Un,The Big'UnClearbrook Traverse,SwSpAxDk,27301,13,41,11,306,Thunder Soulstone (M),Thunder Soulstone (L) x1 (100%)
+???,An Encounter with HeidneSunshade Sands,SpAxBwIcLt,43624,20,170,41,3053,Reaping Slash Mastery,-
+Rosso,An Encounter with PrimroseSunshade,SwAxStThWi,41328,24,170,41,3089,Fortifying Nut,Fortifying Nut x1 (100%)
+Heidne,An Encounter with HeidneFlamesgrace Wilds,SpAxBwIcLt,43624,20,170,41,3053,Ice Soulstone (M),Inhibit Offense Mastery x1 (100%)
+Slave Trader,An Encounter with HeidneFinesand Ruins,SwDgAxTh,17760,10,46,16,1198,Heavy Coin Pouch,-
+Heidne,An Encounter with HeidneWishvale,SpAxBwIcLt,43624,20,170,41,3053,Energizing Pomegranate (M),-
+Mighty Mánagarmr,Alpaca RoundupShepherd's Rock Pass,SwBwStFiLt,45900,12,165,47,3731,Nourishing Nut (M),Savage Claw Mastery x1 (100%)
+Vaughner's Underling I,An Encounter with HeidneMan-Eating Miser's Hideout,SpStFnIcTh,9400,12,46,16,1138,Bottle of Poison Dust,-
+Vaughner's Underling II,An Encounter with HeidneMan-Eating Miser's Hideout,SpDgFnIcTh,9500,12,46,16,1138,-,-
+Vaughner the Man-Eating Miser,An Encounter with HeidneMan-Eating Miser's Hideout,SwSpDgThLt,47925,22,165,47,3482,Herb of Vitality,Ruthless Assault Mastery x1 (100%)
+Vaughner's Guard,An Encounter with HeidneMan-Eating Miser's Hideout,SpDgAxIcTh,15984,13,46,16,1138,-,-
+Imposter Olberic,An Encounter with OlbericShepherd's Rock,SwSpIcDk,13000,5,206,47,3696,-,-
+Frost Bear,An Encounter with AlfynFlamesgrace Wilds,SpAxFnWi,16872,12,46,16,1198,Healing Grape,-
+Hoary Howler,An Encounter with AlfynFlamesgrace Wilds,SwSpBwWi,17760,10,46,16,1190,Herb of Awakening,-
+Winter Wanderweed,An Encounter with AlfynFlamesgrace Wilds,SwAxStWi,15984,13,46,16,1172,Herb of Awakening,-
+Wild Boar,An Encounter with H'aanitGreat Tree's Tears,SwBwTmDk,30212,10,182,55,4123,Healing Grape (M),-
+Ivory Shadow,An Encounter with H'aanitGreat Tree's Tears,SwBwTmDk,80358,25,258,59,4759,Nourishing Nut (M),Nourishing Nut (M) x1 (100%)
+River Frogking I,An Encounter with CarindaEast Clearbrook Traverse,SwStWiDk,25000,10,55,18,1304,Cleansing Leaf,-
+Slayer Bug,An Encounter with CarindaEast Clearbrook Traverse,SwAxStDk,16000,6,55,18,1325,Cleansing Leaf,-
+Motley Slug,An Encounter with CarindaEast Clearbrook Traverse,TmFiIcLt,14000,8,55,18,1310,Cleansing Leaf,-
+Thief,A Long-Lost LoveCavern of Mists,SwBwFnFiTh,17499,12,50,16,1267,Sharp Nut (M),-
+Thief,A Long-Lost LoveCavern of Mists,SwBwFnFiTh,17499,12,50,16,1267,-,-
+Thief,A Long-Lost LoveCavern of Mists,SpBwStFiIc,14000,9,50,16,1267,-,-
+Colossal Blightant,An Encounter with EsperreSufrataljah Sands,SpBwFiLt,76791,24,0,0,0,-,-
+Colossal Blightant,An Encounter with EsperreSufrataljah Sands,SpBwFiLt,76791,24,218,55,4342,Bottle of Poison Dust,Antidote Stone x1 (100%)
+Immoral Noble,An Encounter with XercGrandport: Estate Entrance,SpDgBwTmFn,38350,16,272,55,4424,Almighty Soulstone,Energizing Pomegranate (L) x1 (100%)
+Immoral Noble's Lackey,An Encounter with XercGrandport: Estate Entrance,SpDgAxBwFn,25606,15,0,0,0,-,-
+Gluttonous Salamander,An Encounter with CyrusAtlasdam Flats,SpAxIcLt,80358,25,258,59,4569,Olive of Life (L),-
+Edwin,An Encounter with OphiliaFlamesgrace Wilds,SwSpStIcTh,61625,20,339,60,4640,Critical Nut (M),Stimulating Cuffs x1 (100%)
+Edwin's Subordinate,An Encounter with OphiliaFlamesgrace Wilds,SwSpDgTh,16170,10,0,0,0,-,-
+Detof Clan Pursuer,The Missing BrotherEast Cyphlo Banks,SpBwTmThDk,20272,13,80,20,1584,Critical Nut (M),-
+Detof Clan Pursuer,The Missing BrotherEast Cyphlo Banks,SpBwTmThDk,20272,13,80,20,1584,-,-
+Detof Clan Pursuer,The Missing BrotherEast Cyphlo Banks,SpAxFnIcTh,17500,11,80,20,1584,-,-
+Fierce Fly,Treasure Event Battle 1Golden Palace: Middle Floor,SpBwIcWi,12699,6,40,15,449,-,-
+Brigand Bones II,Treasure Event Battle 1Golden Palace: Middle Floor,AxStFiLt,12699,6,44,15,450,-,-
+Light Revenant,Treasure Event Battle 2Golden Palace: Lower Floor,SwBwStDk,20235,10,87,16,464,-,-
+Gold Remnant,Treasure Event Battle 2Golden Palace: Lower Floor,SwSpAxLt,15438,8,70,15,446,-,-
+Light Revenant,Treasure Event Battle 3Golden Palace: Lower Floor,SwBwStDk,20235,10,87,16,464,-,-
+Ivory Remnant,Treasure Event Battle 3Golden Palace: Lower Floor,SwSpAxDk,15438,8,64,15,443,-,-
+Giant Gator,An Encounter with ReimeSubterranean Arena,SwAxStFnIcLt,31022,8,218,55,4181,Healing Grape (M),-
+Spiked Skink,An Encounter with ReimeSubterranean Arena,SpDgStDk,22000,6,0,0,0,-,-
+Barenga,An Encounter with ReimeArena,SwSpBwLtDk,59434,13,360,61,4624,Herb of Vitality,-
+Barenga's Right Arm,An Encounter with ReimeArena,SpAxFnWi,15000,6,0,0,0,-,-
+Barenga's Left Arm,An Encounter with ReimeArena,AxBwStWi,13450,5,0,0,0,-,-
+Chilritta,An Encounter with ReimeArena,SwDgBwIcLt,120000,24,456,68,5382,Magic Nut (M),-
+Chilritta's #1 Apprentice,An Encounter with ReimeArena,SwSpDgFnIc,32000,7,0,0,0,-,-
+Chilritta's #2 Apprentice,An Encounter with ReimeArena,SpDgFnLt,21075,6,0,0,0,-,-
+Reime,An Encounter with ReimeArena,AxFnTh,440000,29,751,81,6353,Vengeful Blade Mastery,Judicious Blade Mastery x1 (100%)
+Gigantes,RiverlandsPath to Waterpool Caves,SwBwFiIcTh,114684,18,191,39,1386,Olive of Life (M),Nourishing Nut (L) x1 (100%)
+Man-Eating Flora,WoodlandsPath to Herminia's Manse,SpDgStFi,93558,14,191,39,1386,Herb of Vitality,Invigorating Nut (L) x1 (100%)
+Man-Eating Virus,WoodlandsPath to Herminia's Manse,SwSpAxFiWi,31186,8,0,0,0,-,-
+Tyrannodrake,CliftlandsGray Grotto: Depths,SwSpDgAxBwStTmFnFiIcLtDk,179928,22,325,49,1782,Inspiriting Plum (M),Reinvigorating Jam x1 (100%)
+Sand Lion,SunlandsFinesand Ruins,SpAxTmIcLtDk,184926,20,325,49,1782,Resistant Nut (M),Tough Nut (L) x1 (100%)
+Auðnvarg,FlatlandsAtlasdam Flats,SwAxBwStFnFiThWiLt,300403,24,536,60,2178,Energizing Pomegranate (M),Light Nut (L) x1 (100%)
+Battle-Worn Shark,CoastlandsThe Outersea,SpDgStTmFi,284336,25,536,60,2178,Ice Soulstone (XL),Ice Soulstone (XL) x1 (100%)
+Sultravi,HighlandsMt. Berecain,SwAxFnIcTh,191487,17,2250,88,6866,Fire Soulstone (XL),Fire Soulstone (XL) x1 (100%)
+Gigantes,ArenaWishvale,SwBwFiIcTh,147960,22,600,82,5940,Olive of Life (M),-
+Man-Eating Flora,ArenaWishvale,SpDgStFi,125518,18,600,82,5940,Herb of Vitality,-
+Man-Eating Virus,ArenaWishvale,SwSpAxFiWi,31186,8,0,0,0,-,-
+Tyrannodrake,ArenaWishvale,SwBwStFnFiIc,370688,26,991,100,7261,Inspiriting Plum (M),-
+Sand Lion,ArenaWishvale,SpAxTmIcLtDk,375032,25,991,100,7261,Healing Grape (M),-
+Auðnvarg,ArenaWishvale,AxBwFnFiLt,580600,28,2175,118,8582,Energizing Pomegranate (M),Reinvigorating Jam x1 (10%)
+Battle-Worn Shark,ArenaWishvale,SwSpDgAxStTmFiTh,601203,30,2175,118,8582,Ice Soulstone (XL),Refreshing Jam x1 (10%)
+Sultravi,ArenaWishvale,SwAxFnIcTh,216396,13,5907,102,7922,Fire Soulstone (XL),Almighty Olive x1 (5%)
+Immortal Flame,ArenaWishvale,SwAxFnIcTh,28490,8,0,0,0,-,-
+Immortal Flame,ArenaWishvale,SwAxFnIcTh,28490,8,0,0,0,-,-
+Immortal Flame,ArenaWishvale,SwAxFnIcTh,28490,8,0,0,0,-,-
+Menacing Frostwing Serpent,FrostlandsSnowshard Grotto,SwDgAxBwTh,4498,6,14,9,261,-,Radiant Cornerstone x1 (100%)
+Menacing Ettin Asp,FlatlandsSerpent's Burrow,SwAxBwFiLt,4552,6,19,10,291,-,Radiant Cornerstone x1 (100%)
+Menacing Demon Deer,WoodlandsHerminia's Manse: Entrance,SwAxBwThDk,6068,7,19,10,282,-,Radiant Cornerstone x1 (100%)
+Menacing Ice Lizardman IV,FrostlandsEmberglow Laboratory: Entrance,DgAxBwWi,6784,7,19,10,289,-,Radiant Cornerstone x1 (100%)
+Menacing Senior Fellow I,FrostlandsEmberglow Laboratory,SwAxTmIcLt,6068,7,19,10,296,-,Radiant Cornerstone x1 (100%)
+Menacing Thespian (Leader),FlatlandsAmphitheatre: Dressing Room,SwAxStThWi,6068,7,19,10,287,-,Radiant Cornerstone x1 (100%)
+Menacing Accursed Armor,FrostlandsSubterranean Snow Ruins,SwDgAxFiWi,7506,7,33,14,395,-,Radiant Cornerstone x1 (100%)
+Menacing Wind Elemental,FlatlandsKnights Ardante Garrison,AxTmFiThDk,7506,7,33,14,385,-,Radiant Cornerstone x1 (100%)
+Menacing Frost Bear,FrostlandsEmberglow Slopes,SwAxBwTmFi,7506,7,33,14,396,-,Radiant Cornerstone x1 (100%)
+Menacing Guard Dog,WoodlandsAuguste's Villa,SwAxStFiIc,7506,7,33,14,406,-,Radiant Cornerstone x1 (100%)
+Herminia's Mighty Soldier II,WoodlandsHerminia's Manse,SwDgAxThWi,10545,8,40,19,566,-,Radiant Cornerstone x1 (100%)
+Menacing Sticky Slug,WoodlandsHerminia's Manse: Cellars,SwDgBwFiWi,8923,7,40,19,542,-,Radiant Cornerstone x1 (100%)
+Menacing Thespian (Ruffian),FlatlandsAmphitheatre: Backstage,SwAxStTmTh,10545,8,40,19,556,-,Radiant Cornerstone x1 (100%)
+Menacing Thespian (Guard),FlatlandsAmphitheatre: Underground,SwAxStTmTh,9734,8,40,19,559,-,Radiant Cornerstone x1 (100%)
+Menacing Cetus Maximus,CoastlandsIsle of Orsa: Depths,SwAxThWi,16520,12,57,21,611,-,Radiant Cornerstone x1 (100%)
+Menacing Barnacle Tortoise,CoastlandsMiddlesea,SpAxBwWi,58560,13,73,20,597,-,Radiant Cornerstone x1 (100%)
+Menacing Lightning Elemental,CliftlandsGray Grotto: Depths,AxTmFiIcWiLt,21818,12,73,25,727,-,Radiant Cornerstone x1 (100%)
+Menacing Carmine Eagle,CliftlandsGeist Canyon,SwBwTmWi,26706,12,77,26,759,-,Radiant Cornerstone x1 (100%)
+Menacing Master Thief II,RiverlandsWaterpool Caves,SpAxFnThLt,60995,16,84,27,780,-,Radiant Cornerstone x1 (100%)
+Menacing Desert Worm,SunlandsFinesand Ruins,SpDgFnDk,62643,16,88,28,828,-,Radiant Cornerstone x1 (100%)
+Menacing Highland Ratking I,HighlandsValley of Death,SwDgBwFnThLt,62643,17,94,29,820,-,Radiant Cornerstone x1 (100%)
+Menacing Guardian Mk.II,RiverlandsCastle Riven,SwDgStFn,31970,14,97,33,974,-,Radiant Cornerstone x1 (100%)
+Menacing Dreadwing,CliftlandsRoad to Castle Edoras,SwSpBwWiLt,34254,14,101,34,952,-,Radiant Cornerstone x1 (100%)
+Menacing Woolly Spider,HighlandsCavern of Mists,SwSpAxFiIc,43428,14,105,32,918,-,Radiant Cornerstone x1 (100%)
+Menacing Combatant (Warrior),WoodlandsSubterranean Arena,DgBwThDk,79599,18,123,33,931,-,Radiant Cornerstone x1 (100%)
+Menacing Icky Slug,WoodlandsGreat Tree's Tears,DgTmFnLt,78083,19,123,33,929,-,Radiant Cornerstone x1 (100%)
+Menacing River Froggen II,RiverlandsEast Cyphlo Banks,SwStWiDk,63990,12,123,33,970,-,Radiant Cornerstone x1 (100%)
+Mighty Slayer Bug,RiverlandsCyphlo Banks,SwAxFiLt,63990,12,123,33,976,-,Radiant Cornerstone x1 (100%)
+Menacing Reaper Crab,RiverlandsMisty Falls,DgAxThDk,87606,11,138,35,1000,-,Radiant Cornerstone x1 (100%)
+Menacing Test Subject (Big Beast),FrostlandsEmberglow Laboratory: Inner Chambers,SpAxFnFiWiDk,81120,14,123,33,942,-,Radiant Cornerstone x1 (100%)
+Menacing Gold Wind Curator,SunlandsSufrataljah: Palace - Upper Floor,SpBwThDk,94907,16,154,36,1045,-,Radiant Cornerstone x1 (100%)
+Menacing Electric Catfish,CoastlandsOutersea,SwSpAxDk,92400,22,188,40,1141,-,Radiant Cornerstone x1 (100%)
+Menacing Ice Remnant Mk.II,CoastlandsShipwreck Island,SpDgAxFiWi,95850,28,229,39,1122,-,Radiant Cornerstone x1 (100%)
+Menacing Cleaving Armor,CoastlandsGrandport Sewers: Depths,AxStThLt,117992,12,200,36,1042,-,Radiant Cornerstone x1 (100%)
+Menacing Cait (Snow),FrostlandsValley of the Flame,SwDgAxSt,30,15,1000,75,2995,-,Cat Whisker x1 (100%)
+Mighty Ice Lizardman VI,FrostlandsCave Of Origin,DgBwFiWi,112860,22,200,36,1032,-,Radiant Cornerstone x1 (100%)
+Menacing Master Thief III,WoodlandsHerminia's Former Manse,SwBwIcLt,114807,12,218,38,1128,-,Radiant Cornerstone x1 (100%)
+Menacing Ivory Revenant,SunlandsGolden Palace: Upper Floor,SwBwStDk,124800,14,240,40,1172,-,Radiant Cornerstone x1 (100%)
+Menacing Gold Revenant,SunlandsGolden Palace: Lower Floor,SwBwDk,104643,22,240,40,1133,-,Cat God's Statue x1 (100%)
